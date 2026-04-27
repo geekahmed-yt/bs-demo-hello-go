@@ -1,0 +1,8 @@
+site_name: bs-demo-hello-go
+site_description: 
+
+nav:
+  - Home: index.md
+
+plugins:
+  - techdocs-core
